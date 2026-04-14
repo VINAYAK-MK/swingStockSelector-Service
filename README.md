@@ -1,0 +1,1 @@
+# swingStockSelector-Service
